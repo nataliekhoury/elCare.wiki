@@ -1,5 +1,4 @@
-### <u> Students </u>
-<br>
+### <u> Students </u><br>
 Natalie Khoury <br>
 Suzan Abu Dalu
 
