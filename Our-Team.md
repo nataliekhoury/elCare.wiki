@@ -3,5 +3,5 @@
 Natalie Khoury <br>
 Suzan Abu Dalu
 
-### <u> Instructor: </u><br>
+### <u> Instructor </u><br>
 Tamar Bash
