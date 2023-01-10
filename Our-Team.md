@@ -1,7 +1,7 @@
 ### <u> Students </u>
 <br>
-Natalie Khoury 
+Natalie Khoury <br>
 Suzan Abu Dalu
 
-### Instructor: 
+### <u> Instructor: </u><br>
 Tamar Bash
