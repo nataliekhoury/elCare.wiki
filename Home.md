@@ -1,4 +1,4 @@
-# Welcome to the elCare wiki!!!
+# Welcome to the elCare wiki!
 
 
 <img align="left" width="138" alt="Screenshot 2023-01-10 at 18 14 53" src="https://user-images.githubusercontent.com/99803200/211604394-d5a288d7-82bb-4200-bce1-9a994378b756.png">
