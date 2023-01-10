@@ -1,6 +1,8 @@
 # Welcome to the elCare wiki!
 
-<img align="left" width="361" alt="Screenshot 2023-01-10 at 18 08 05" src="https://user-images.githubusercontent.com/99803200/211603238-aefb1d56-a013-4e92-98d7-ba804b30f51d.png">
+align="center"
+<img width="138" alt="Screenshot 2023-01-10 at 18 14 53" src="https://user-images.githubusercontent.com/99803200/211604394-d5a288d7-82bb-4200-bce1-9a994378b756.png">
+
 
 ## Brief Description
 
