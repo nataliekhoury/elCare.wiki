@@ -6,4 +6,4 @@
 
 ## <u> Brief Description</u> <br>
 
-We are an application that helps the elderly and their caregivers. The purpose is to start with making it easier for the society to connect together and build a working helpful community. Each elderly will have only one caregiver and vice versa.
+An application that helps the elderly and their caregivers. The purpose is to start with making it easier for the society to connect together and build a working helpful community. Each elderly will have only one caregiver and vice versa.
