@@ -1,4 +1,4 @@
-_**# Welcome to the elCare wiki!**_
+# Welcome to the elCare wiki!
 
 ![image 9](https://user-images.githubusercontent.com/99803200/211599239-19055e72-83cf-4c36-be28-4f419b21d3a1.png)
 
