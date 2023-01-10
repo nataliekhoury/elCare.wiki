@@ -1,5 +1,5 @@
 ### Students:
-Natalie Khoury
+Natalie Khoury <br>
 Suzan Abu Dalu
 
 ### Instructor: 
