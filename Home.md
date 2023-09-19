@@ -9,17 +9,17 @@ elCare is a purpose-driven application designed to make a positive impact on the
 
 In a world where loneliness and caregiver shortages are pressing challenges, [Your App's Name] is here to bridge the gap. We envision a future where every elderly individual has a dedicated caregiver, and every caregiver has the opportunity to provide essential assistance while building fulfilling connections.
 
-Features Designed for You
+**Features Designed for You**
 
-[Your App's Name] is packed with specialized features tailored to meet the unique needs of elderly individuals and caregivers. From intuitive communication tools to robust caregiving resources, our app is built to enhance the quality of life for seniors and ease the responsibilities of caregivers.
+elCare is packed with specialized features tailored to meet the unique needs of elderly individuals and caregivers. From intuitive communication tools to robust caregiving resources, our app is built to enhance the quality of life for seniors and ease the responsibilities of caregivers.
 
-Addressing Critical Issues
+**Addressing Critical Issues**
 
-We recognize the urgency of addressing two critical societal issues: loneliness among the elderly and the shortage of qualified caregivers. By harnessing the power of OpenAI and cutting-edge technology, [Your App's Name] connects seniors with suitable caregivers and fosters a supportive community where everyone can thrive.
+We recognize the urgency of addressing two critical societal issues: loneliness among the elderly and the shortage of qualified caregivers. By harnessing the power of OpenAI and cutting-edge technology, elCare connects seniors with suitable caregivers and fosters a supportive community where everyone can thrive.
 
-What You'll Find in this Wiki
+**What You'll Find in this Wiki**
 
-This GitHub Wiki serves as a comprehensive resource for [Your App's Name]. Whether you're a user, developer, or contributor, this wiki provides essential information on how to get started, use the app effectively, and contribute to our mission.
+This GitHub Wiki serves as a comprehensive resource for elCare. Whether you're a user, developer, or contributor, this wiki provides essential information on how to get started, use the app effectively, and contribute to our mission.
 
 Explore our documentation, tutorials, and guidelines to discover how you can be part of this transformative journey. Together, we can make a difference in the lives of the elderly and caregivers, one connection at a time.
 
