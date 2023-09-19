@@ -3,13 +3,9 @@
 
 <img align="left" width="138" alt="Screenshot 2023-01-10 at 18 14 53" src="https://user-images.githubusercontent.com/99803200/211604394-d5a288d7-82bb-4200-bce1-9a994378b756.png">
 
-
-Brief Description
-
-
 elCare is a purpose-driven application designed to make a positive impact on the lives of the elderly and their caregivers. Our mission is to create a stronger, more connected society by facilitating meaningful relationships and building a thriving community of support.
 
-## <u> Our Vision</u> <br>
+<u> Our Vision</u> <br>
 
 In a world where loneliness and caregiver shortages are pressing challenges, [Your App's Name] is here to bridge the gap. We envision a future where every elderly individual has a dedicated caregiver, and every caregiver has the opportunity to provide essential assistance while building fulfilling connections.
 
